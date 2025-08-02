@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Encapsulate field &apos;RightSidebar.pause_play_button&apos; in &apos;RightSidebar&apos;&#x0D;&#x0A;- Original project: &apos;MUSIC PLAYER&apos;&#x0D;&#x0A;- Original element: &apos;RightSidebar.pause_play_button&apos;&#x0D;&#x0A;- Getter method name: &apos;getPause_play_button&apos;&#x0D;&#x0A;- Field visibility: &apos;public&apos;&#x0D;&#x0A;- Use getter and setter methods in declaring type" comments="false" declaring="true" description="Encapsulate field &apos;pause_play_button&apos;" flags="589830" getter="getPause_play_button" id="org.eclipse.jdt.ui.self.encapsulate" input="/src\/main\/java&lt;{RightSidebar.java[RightSidebar^pause_play_button" insertion="1" stamp="1690697048116" version="1.0" visibility="1"/>
+</session>

@@ -1,0 +1,10 @@
+import java.awt.Component;
+import java.awt.event.MouseEvent;
+import java.awt.event.MouseListener;
+
+public class SongPanelMouseEvent extends MouseEvent {
+
+    public SongPanelMouseEvent(MouseListener mouseListener, int x, int y, int clickCount) {
+        super(mouseListener, MouseEvent.MOUSE_CLICKED, System.currentTimeMillis(), 0, x, y, clickCount, false);
+    }
+}

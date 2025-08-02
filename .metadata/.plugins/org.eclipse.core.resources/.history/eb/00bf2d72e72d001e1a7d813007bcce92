@@ -1,0 +1,11 @@
+public class Application{
+
+	
+	public Application() {
+        javax.swing.SwingUtilities.invokeLater(() -> {
+        	MainFrame m = new MainFrame();
+        	m.setVisible(true);
+            
+        });
+	}
+}

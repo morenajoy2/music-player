@@ -1,0 +1,62 @@
+import java.awt.BorderLayout;
+
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.JPanel;
+import javax.swing.JTextField;
+import javax.swing.SwingUtilities;
+
+public class LogIn {
+	
+	private Registration register = new Registration();
+	private JFrame frame;
+	private JLabel lblUsername;
+	private JLabel lblPassword;
+	private JPanel pnlMain;
+	private JTextField tfUsername;
+	private JTextField tfPassword;
+
+
+
+	public LogIn() {
+		frame = new JFrame();
+		frame.setSize(800,500);
+		frame.setVisible(true);
+		frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+		
+		
+		pnlMain = new JPanel(new BorderLayout());
+		
+		JPanel pnlInput = new JPanel();
+		
+		lblUsername = new JLabel("Username:");
+		tfUsername = new JTextField(10);
+		
+		
+		pnlInput.add(lblUsername);
+		pnlInput.add(tfPassword);
+		
+		lblPassword = new JLabel("Password:");
+		tfPassword = new JLabel(10);
+		pnlInput.add(lblPassword);
+		pnlInput.add(tfPassword);
+		
+		pnlMain.add(pnlInput, BorderLayout.NORTH);
+		
+		
+		
+		
+		
+	}
+	
+//	public static void main(String[] args) {
+//        SwingUtilities.invokeLater(new Runnable() {
+//            @Override
+//            public void run() {
+//                LogIn login = new LogIn();
+//                Registration r = new Registration();
+//            }
+//        });
+//    }
+	
+}

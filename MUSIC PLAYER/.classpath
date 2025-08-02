@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="src/main/java"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-17">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="con" path="org.eclipse.jdt.USER_LIBRARY/jpalibs">
+		<attributes>
+			<attribute name="owner.project.facets" value="jpt.jpa"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="javax.persistence_2.2.1.v201807122140.jar" sourcepath="javax.persistence_2.2.1.v201807122140.jar"/>
+	<classpathentry kind="lib" path="C:/Users/KENNICHI O NITTA/OneDrive - Mapúa University/ARCHIVE/SUBMISSIONS/4th Quarter/IT191/GROUP PROJECT/MUSIC PLAYER/eclipselink-2.5.2.jar"/>
+	<classpathentry kind="lib" path="C:/Users/KENNICHI O NITTA/OneDrive - Mapúa University/ARCHIVE/SUBMISSIONS/4th Quarter/IT191/GROUP PROJECT/MUSIC PLAYER/javax.persistence_2.2.1.v201807122140.jar"/>
+	<classpathentry kind="lib" path="C:/Users/KENNICHI O NITTA/OneDrive - Mapúa University/ARCHIVE/SUBMISSIONS/4th Quarter/IT191/GROUP PROJECT/MUSIC PLAYER/mysql-connector-j-8.0.32.jar"/>
+	<classpathentry kind="lib" path="C:/Users/KENNICHI O NITTA/OneDrive - Mapúa University/ARCHIVE/SUBMISSIONS/4th Quarter/IT191/GROUP PROJECT/MUSIC PLAYER/org.eclipse.persistence.dbws.builder.jar"/>
+	<classpathentry kind="lib" path="C:/Users/KENNICHI O NITTA/OneDrive - Mapúa University/ARCHIVE/SUBMISSIONS/4th Quarter/IT191/GROUP PROJECT/MUSIC PLAYER/org.eclipse.persistence.jpa.modelgen.processor.jar"/>
+	<classpathentry kind="lib" path="C:/Users/KENNICHI O NITTA/OneDrive - Mapúa University/ARCHIVE/SUBMISSIONS/4th Quarter/IT191/GROUP PROJECT/MUSIC PLAYER/org.eclipse.persistence.jpars.jar"/>
+	<classpathentry kind="lib" path="C:/Users/KENNICHI O NITTA/OneDrive - Mapúa University/ARCHIVE/SUBMISSIONS/4th Quarter/IT191/GROUP PROJECT/MUSIC PLAYER/org.eclipse.persistence.jpars-javadoc.jar"/>
+	<classpathentry kind="lib" path="C:/Users/KENNICHI O NITTA/OneDrive - Mapúa University/ARCHIVE/SUBMISSIONS/4th Quarter/IT191/GROUP PROJECT/MUSIC PLAYER/org.eclipse.persistence.oracleddlparser.jar"/>
+	<classpathentry kind="lib" path="jlayer-1.0.1.jar"/>
+	<classpathentry kind="output" path="build/classes"/>
+</classpath>

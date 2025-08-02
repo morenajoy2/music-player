@@ -1,0 +1,103 @@
+import java.awt.*;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+import java.util.List;
+import javax.swing.*;
+
+public class Registration {
+    private JFrame frame;
+    private JPanel pnlMainRegistration;
+    private JPanel pnlInputField;
+    private JPanel pnlButton;
+    private JLabel lblUsername;
+    private JLabel lblPassword;
+    private JLabel lblPasswordConfirmed;
+    private JTextField tfUsername;
+    private JPasswordField pfPassword;
+    private JPasswordField pfPasswordConfirmed;
+    private JButton btnAdd;
+    private JButton btnUpdate;
+    private JButton btnRemove;
+    private JTextArea ta;
+    
+    
+
+    // Other variables (userPersist, userEntity, ta, refresh, clear, etc.)
+
+    public Registration() {
+        // Other initialization code
+
+        // Main registration panel with GridBagLayout
+        pnlMainRegistration = new JPanel(new GridBagLayout());
+        GridBagConstraints gbc = new GridBagConstraints();
+        gbc.insets = new Insets(5, 5, 5, 5); // Padding between components
+
+        // Inputting Field Panel
+        pnlInputField = new JPanel(new GridBagLayout());
+
+        // Username label and text field
+        lblUsername = new JLabel("Create Username:");
+        tfUsername = new JTextField(10);
+        gbc.gridx = 0;
+        gbc.gridy = 0;
+        pnlInputField.add(lblUsername, gbc);
+        gbc.gridx = 1;
+        pnlInputField.add(tfUsername, gbc);
+
+        // Password label and password field
+        lblPassword = new JLabel("Set Password:");
+        pfPassword = new JPasswordField(10);
+        gbc.gridx = 0;
+        gbc.gridy = 1;
+        pnlInputField.add(lblPassword, gbc);
+        gbc.gridx = 1;
+        pnlInputField.add(pfPassword, gbc);
+
+        // Confirmed Password label and password field
+        lblPasswordConfirmed = new JLabel("Confirmed Password:");
+        pfPasswordConfirmed = new JPasswordField(10);
+        gbc.gridx = 0;
+        gbc.gridy = 2;
+        pnlInputField.add(lblPasswordConfirmed, gbc);
+        gbc.gridx = 1;
+        pnlInputField.add(pfPasswordConfirmed, gbc);
+
+        gbc.gridx = 0;
+        gbc.gridy = 0;
+        pnlMainRegistration.add(pnlInputField, gbc);
+
+        // Text area to display users
+        ta = new JTextArea(10, 30);
+        ta.setEditable(false);
+        JScrollPane scrollPane = new JScrollPane(ta);
+        gbc.gridx = 0;
+        gbc.gridy = 1;
+        pnlMainRegistration.add(scrollPane, gbc);
+
+        // Button Panel
+        //pnlButton = new JPanel(new FlowLayout());
+
+        //btnAdd = new JButton("Add User");
+        // Other button-related code...
+
+        //pnlButton.add(btnAdd);
+        //pnlButton.add(btnUpdate);
+        //pnlButton.add(btnRemove);
+        gbc.gridx = 0;
+        gbc.gridy = 2;
+        pnlMainRegistration.add(pnlButton, gbc);
+
+        // Frame and other initialization code...
+    }
+
+    // Other methods...
+
+    public static void main(String[] args) {
+        SwingUtilities.invokeLater(new Runnable() {
+            @Override
+            public void run() {
+                new Registration();
+            }
+        });
+    }
+}

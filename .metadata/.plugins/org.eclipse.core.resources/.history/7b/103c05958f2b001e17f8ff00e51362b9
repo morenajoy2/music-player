@@ -1,0 +1,52 @@
+import java.awt.Canvas;
+import java.awt.Dimension;
+import java.awt.Graphics;
+import java.awt.Image;
+import java.awt.Toolkit;
+import java.awt.image.BufferedImage;
+import java.io.File;
+import java.io.IOException;
+
+import javax.imageio.ImageIO;
+import javax.swing.JPanel;
+
+public class ImagePanel extends Canvas {
+
+    private BufferedImage image;
+    
+    private String image_location;
+
+    public ImagePanel(String image_title) {
+        setImage_location("PICTURES/" + image_title + ".png");
+
+        this.setPreferredSize(new Dimension(72, 72));
+        
+        repaint();
+    }
+
+    public ImagePanel(String image_title, Dimension diff_dim) {
+    	setImage_location("PICTURES/" + image_title + ".png");
+
+        this.setPreferredSize(diff_dim);
+        
+        repaint();
+    }
+    
+    public void paint(Graphics g) {
+    	    	
+        Toolkit t=Toolkit.getDefaultToolkit();  
+        Image i=t.getImage(this.image_location);  
+        
+        g.drawImage(i, 0,0,this);  
+    }
+
+	public String getImage_location() {
+		return image_location;
+	}
+
+	public void setImage_location(String image_location) {
+		this.image_location = image_location;
+	}
+
+
+}

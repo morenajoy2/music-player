@@ -1,0 +1,17 @@
+1690199391186	Delete element
+1690356449440	Delete element
+1690356455414	Delete element
+1690360507429	Encapsulate field 'image_location'
+1690367574959	Encapsulate field 'current_song_image'
+1690367962187	Encapsulate field 'is_selected'
+1690368220804	Encapsulate field 'current_song_panel'
+1690448604491	Encapsulate field 'songTitles'
+1690448687282	Encapsulate field 'song_panels'
+1690449453164	Encapsulate field 'scrollPane'
+1690451521596	Encapsulate field 'is_playing'
+1690451571961	Encapsulate field 'song_title'
+1690451956379	Encapsulate field 'songNumber'
+1690453633260	Encapsulate field 'totalLength'
+1690453643118	Encapsulate field 'pauseLength'
+1690528181085	Encapsulate field 'current_song_panel'
+1690528917587	Encapsulate field 'idx'
